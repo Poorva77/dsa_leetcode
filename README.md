@@ -386,6 +386,7 @@ My daily coding submissions for the #teachersDayChallenge by vitb
 | ------- |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Poorva77/dsa_leetcode/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/Poorva77/dsa_leetcode/tree/master/0035-search-insert-position) |
+| [0278-first-bad-version](https://github.com/Poorva77/dsa_leetcode/tree/master/0278-first-bad-version) |
 | [0287-find-the-duplicate-number](https://github.com/Poorva77/dsa_leetcode/tree/master/0287-find-the-duplicate-number) |
 | [0349-intersection-of-two-arrays](https://github.com/Poorva77/dsa_leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Poorva77/dsa_leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -767,4 +768,8 @@ My daily coding submissions for the #teachersDayChallenge by vitb
 | [1683-invalid-tweets](https://github.com/Poorva77/dsa_leetcode/tree/master/1683-invalid-tweets) |
 | [1757-recyclable-and-low-fat-products](https://github.com/Poorva77/dsa_leetcode/tree/master/1757-recyclable-and-low-fat-products) |
 | [1934-confirmation-rate](https://github.com/Poorva77/dsa_leetcode/tree/master/1934-confirmation-rate) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Poorva77/dsa_leetcode/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
